@@ -9,3 +9,7 @@ https://labrynth.info.
 - `CNAME` names the domain.
 
 The old NAWCQ 2026 prep site is in this repository's history.
+
+`privacy.html`, `terms.html` and `style.css` are Neue Master Tool's privacy policy and terms, copied from
+`kai-master-tool/site/`, so a link to them at labrynth.info (Google's sign-in screen for Drive sync) keeps working. The
+app's own page is at https://kaiharimoto.github.io/kai-master-tool/.
